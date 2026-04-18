@@ -2,3 +2,4 @@ Hello, Git!
 Git is awesome!
 Learning is git fun!
 Day 3 is exciting!
+git diff is powerful!
