@@ -1,2 +1,3 @@
 Hello, Git!
 Git is awesome!
+Learning is git fun!
